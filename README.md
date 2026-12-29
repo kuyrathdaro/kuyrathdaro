@@ -51,8 +51,8 @@ I'm a software engineer with a bachelor's degree in Computer Science and Enginee
 ## GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kuyrathdaro&amp;show_icons=true&amp;theme=highcontrast" height="170" alt="Daro's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kuyrathdaro&amp;layout=compact&amp;theme=highcontrast" height="170" alt="Daro's most used languages" />
+  <img src="https://github-stats-extended-amber-one.vercel.app/api?username=kuyrathdaro&amp;show_icons=true&amp;theme=highcontrast" height="170" alt="Daro's GitHub stats" />
+  <img src="https://github-stats-extended-amber-one.vercel.app/api/top-langs/?username=kuyrathdaro&amp;layout=compact&amp;theme=highcontrast" height="170" alt="Daro's most used languages" />
 </div>
 
 ## GitAnimals
